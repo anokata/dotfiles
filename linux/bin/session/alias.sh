@@ -101,6 +101,7 @@ alias youtubebe-ok="youtube-dl -f 'bestvideo[height>=720]+bestaudio/best[height>
 alias youtube-name="youtube-dl -f 'bestvideo[height>=72]+bestaudio/best[height>=720]' -o '%(title)s.%(ext)s' --restrict-filenames"
 alias yt-audio-only="yt-dlp -f 'ba'"
 alias yt-audio-mp3="yt-dlp -f 'ba' -x --audio-format mp3"
+alias ytam="yt-audio-mp3"
 
 # editors
 alias nano='nano -u -x'

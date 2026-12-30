@@ -24,3 +24,8 @@ else
 end
 
 caps-escape # make caps = escape
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /home/barrinator/.lmstudio/bin
+# End of LM Studio CLI section
+
